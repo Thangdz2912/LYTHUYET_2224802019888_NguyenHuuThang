@@ -1,0 +1,25 @@
+name: app_doc_truyen
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Đảm bảo thụt lề đúng như này
+  vocsy_epub_viewer: ^3.0.0
+  path_provider: ^2.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  assets:
+    - assets/Buoc Vao Coi Tu - Jude Watson.epub
+    - assets/Chiec Nhan Tinh Co - Sir Arthur Conan Doyle.epub
